@@ -12,3 +12,4 @@ labels.py
 svm_model.pkl
 X.npy
 Y.npy
+labels.npy
