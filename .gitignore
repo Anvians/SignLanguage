@@ -1,0 +1,14 @@
+# Ignore dataset folder
+/dataset/
+
+# Ignore VSCode settings folder
+.vscode/
+
+# Ignore output folder
+/output/
+
+# Ignore machine learning model and dataset files
+labels.py
+svm_model.pkl
+X.npy
+Y.npy
